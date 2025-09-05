@@ -1,4 +1,4 @@
- Dynamic Upgrade Path Navigator
+## Dynamic Upgrade Path Navigator
 
 A **Python Flask + React + Tailwind** project for planning Cloudera CDP upgrade paths. The project has been converted from a pure React application to use Python for the backend logic while keeping the React frontend.
 
